@@ -17,11 +17,11 @@ About me:
 
 
 contact me with:
-<a href="https://t.me/@muteimoury">
+<a href="https://t.me/muteimoury">
   <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 
-<a href="https://instagram.com/@mh_teimoury">
+<a href="https://instagram.com/mh_teimoury">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
