@@ -5,7 +5,7 @@
 
 
 ## Hi my name is muhammad
-computer student in iauh
+Computer Engineering Student 
 
 <!--
 **mohammad-teimouri1999/mohammad-teimouri1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
