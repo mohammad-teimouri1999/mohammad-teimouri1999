@@ -16,13 +16,15 @@ About me:
 - 🌱 I’m currently learning computer vision
 
 
-contact me with:
-<a href="https://t.me/muteimoury">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://t.me/mh_teimoury">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/muteimoury">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+ 
+</p>
 
-<a href="https://instagram.com/mh_teimoury">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
 
 -->
