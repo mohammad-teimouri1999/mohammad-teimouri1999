@@ -9,8 +9,14 @@ About me:
 - 🔭 I’m currently working on computer vision lesson exercise
 - 🌱 I’m currently learning computer vision
 
+
 contact me with:
-instagram: @muteimoury
-telegram: @mh_teimoury
+<a href="https://t.me/@muteimoury">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+<a href="https://instagram.com/@mh_teimoury">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
 -->
